@@ -1,0 +1,8 @@
+vpc_cidr = "10.0.0.0/16"
+vpc_name = "MFA_VPC"
+availability_zone1 = "us-east-1a"
+availability_zone2 = "us-east-1b"
+Public_subnet_cidr = "10.0.2.0/24"
+Private_subnet_cidr = "10.0.3.0/24"
+subnet_Public_name = "MFA_Public_Subnet"
+subnet_Private_name = "MFA_Private_Subnet"
