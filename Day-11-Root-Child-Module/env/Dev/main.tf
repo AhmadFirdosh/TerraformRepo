@@ -42,5 +42,5 @@ module "RDS_Dev" {
   multi-az = false
   deletion-protect = false
   backup-reten-period = 1
-  final-snap-skip = false
+  final-snap-skip = true
 }
