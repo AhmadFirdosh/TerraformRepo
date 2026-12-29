@@ -3,4 +3,5 @@ sudo apt update -y
 sudo apt install python3-pip -y
 touch file-1
 touch file-2
+touch file-5
 touch file-10

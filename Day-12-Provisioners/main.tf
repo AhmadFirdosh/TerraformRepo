@@ -140,7 +140,12 @@ resource "null_resource" "run_script" {
 #   triggers = {
 #     always_run = "${timestamp()}" # This will ensure the provisioner runs every time you apply, as the timestamp will always change.
 #   }
-triggers = {
- script_hash = filemd5("dev.sh") # Rerun only if script changes
+# OR
+# triggers = {
+#  script_hash = filemd5("dev.sh") # Rerun only if script changes
+# }
 }
-}
+# OR
+#Solution-2 to Re-Run the Provisioner
+#Use terraform taint to manually mark the resource for recreation:
+#terraform taint null_resource.run_script
