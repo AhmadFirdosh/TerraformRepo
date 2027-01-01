@@ -51,6 +51,7 @@ resource "aws_instance" "name" {
     subnet_id     = aws_subnet.public_subnet.id
     ami           = "ami-00be561c77abfcb70"
     instance_type = "t3.micro"
+    associate_public_ip_address = true
     for_each = toset(var.server-name)
 
     tags = {
